@@ -99,8 +99,8 @@ function AboutPage() {
     { n: "04", title: "Maker Culture", desc: "We believe every child is a born engineer. We just help bring it out." },
   ];
   const team = [
-    { name: "Surya Prasath", role: "Founder & MD", init: "SP" },
-    { name: "Kishore Kavin", role: "CEO & Head of Curriculum", init: "KK" },
+    { name: "Surya Prasath", role: "Founder & MD", image: "/team/surya-prasath.webp", position: "center 12%" },
+    { name: "Kishore Kavin", role: "CEO & Head of Curriculum", image: "/team/kishore-kavin.webp", position: "center 20%" },
   ];
   return (
     <div style={{ background: "#0a0a0a", paddingTop: 52 }}>
@@ -168,7 +168,7 @@ function AboutPage() {
             {team.map((m, i) => (
               <Reveal key={m.name} delay={i * 120}>
                 <div style={{ background: "#141414", padding: "48px 40px" }}>
-                  <div style={{ width: 72, height: 72, borderRadius: "50%", background: "#050505", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontWeight: 700, fontSize: 22, marginBottom: 24 }}>{m.init}</div>
+                  <img src={m.image} alt={m.name} width={160} height={160} loading="lazy" style={{ display: "block", width: 160, height: 160, maxWidth: "100%", borderRadius: "50%", objectFit: "cover", objectPosition: m.position, background: "#050505", marginBottom: 24 }} />
                   <h3 style={{ fontSize: 20, fontWeight: 600, letterSpacing: "-0.02em", color: "#f5f5f7", marginBottom: 6 }}>{m.name}</h3>
                   <p style={{ color: "#aaa", fontSize: 14 }}>{m.role}</p>
                 </div>
