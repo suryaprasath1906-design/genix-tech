@@ -55,7 +55,7 @@ function NovarisAdvertisement(){
       <p className="novaris-facilities">Breakfast and lunch arrangements. Bus transport from selected locations; details shared after registration.</p>
       <div className="novaris-actions">
         <a className="primary" href="https://novaris.events/rmk" target="_blank" rel="noopener noreferrer">{registrationOpen ? "Register on NOVARIS" : "View event details"} <span aria-hidden="true">↗</span></a>
-        <a className="outline" href="tel:+916382547078">Call 63825 47078</a>
+        <a className="outline" href="tel:+918838845450">Call 88388 45450</a>
       </div>
       {!registrationOpen && <p className="novaris-facilities">The advertised registration deadline has passed. Contact the organiser for availability.</p>}
     </div>
