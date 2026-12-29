@@ -83,3 +83,25 @@ strong{font-size:32px}.block{padding:52px 0}.inner div[style*="grid-template-col
 form{padding:20px}#root>a{width:44px!important;height:44px!important;right:12px!important;bottom:12px!important}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* NOVARIS featured external event */
+.novaris-ad{display:grid;grid-template-columns:minmax(0, .8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px);align-items:center;background:linear-gradient(125deg,#101b2b,#101010 66%);border:1px solid #434750;border-radius:20px;padding:clamp(20px,3.2vw,42px);margin:0 auto 42px}
+.novaris-poster{display:block;width:100%;max-width:390px;justify-self:center;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px #0009}
+.novaris-poster img{display:block;width:100%;height:auto}
+.novaris-info{min-width:0}
+.novaris-info h2{font-size:clamp(31px,4vw,54px);line-height:1.05;letter-spacing:-.045em;margin:14px 0}
+.novaris-info h2 span{display:block;font-size:.55em;letter-spacing:-.025em;color:#d1d7e1;margin-top:7px}
+.novaris-prize{color:#ffd06b;font-weight:750;font-size:clamp(32px,4vw,48px);line-height:1.15;margin:18px 0}
+.novaris-prize span{display:block;color:#e3e3e3;font-size:14px;font-weight:500;letter-spacing:.02em;margin-top:5px}
+.novaris-events{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.novaris-events span{padding:7px 11px;border:1px solid #454d5a;border-radius:7px;color:#e4e8ef;font-size:13px}
+.novaris-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;border-block:1px solid #ffffff22;padding:15px 0;margin:18px 0}
+.novaris-meta dt{font-size:12px;color:#b6b6ba;margin-bottom:5px}
+.novaris-meta dd{font-size:15px;line-height:1.35;font-weight:600}
+.novaris-info p{font-size:15px}
+.novaris-info .novaris-facilities{font-size:13px;margin-top:10px}
+.novaris-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.novaris-actions a{min-height:48px;font-size:14px;padding:0 16px}
+.novaris-ad a:focus-visible{outline:3px solid #ffd06b;outline-offset:4px}
+@media(max-width:800px){.novaris-ad{grid-template-columns:1fr;gap:24px}.novaris-poster{max-width:340px}.novaris-info h2{font-size:clamp(31px,7vw,46px)}}
+@media(max-width:480px){.novaris-ad{padding:16px}.novaris-ad .label{letter-spacing:.075em}.novaris-meta{gap:14px 10px}.novaris-meta dd{font-size:14px}.novaris-actions a{flex:1 1 100%;}}

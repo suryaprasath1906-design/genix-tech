@@ -29,6 +29,39 @@ function Navbar({active,go}){
  <button className="menu" aria-label="Menu" aria-expanded={open} onClick={()=>toggle(!open)}>{open?"×":"☰"}</button>
  </div></header>
 }
+function NovarisAdvertisement(){
+  const now = Date.now();
+  if (now >= Date.parse("2027-01-25T00:00:00+05:30")) return null;
+  const registrationOpen = now < Date.parse("2027-01-09T00:00:00+05:30");
+  return <section className="novaris-ad wrap" aria-labelledby="novaris-title">
+    <a className="novaris-poster" href="/events/novaris-2027.webp" target="_blank" rel="noopener noreferrer" aria-label="View the full NOVARIS 2027 event poster">
+      <img src="/events/novaris-2027.webp" alt="NOVARIS 2027 R.M.K. Edition poster, with competition categories, registration details and QR code" width="1050" height="1536" loading="lazy"/>
+    </a>
+    <div className="novaris-info">
+      <div className="label">Event advertisement · External event</div>
+      <h2 id="novaris-title">NOVARIS 2027 <span>R.M.K. Edition</span></h2>
+      <p>Future Technology Championship for school students in Grades 3–12.</p>
+      <div className="novaris-prize">₹5,00,000 <span>total cash prize pool</span></div>
+      <div className="novaris-events" aria-label="Competitive events">
+        {["Working Model","Robo Race","Robo Sumo","Drone Race"].map(event => <span key={event}>{event}</span>)}
+      </div>
+      <dl className="novaris-meta">
+        <div><dt>Event date</dt><dd>24 January 2027</dd></div>
+        <div><dt>Venue</dt><dd>R.M.K. Engineering College</dd></div>
+        <div><dt>Registration fee</dt><dd>₹1,000 per team (max. 2)</dd></div>
+        <div><dt>Registration deadline</dt><dd>8 January 2027</dd></div>
+      </dl>
+      <p>Future Tech Experience Zone, industry tech talks, hands-on workshops and certificates for all participants.</p>
+      <p className="novaris-facilities">Breakfast and lunch arrangements. Bus transport from selected locations; details shared after registration.</p>
+      <div className="novaris-actions">
+        <a className="primary" href="https://novaris.events/rmk" target="_blank" rel="noopener noreferrer">{registrationOpen ? "Register on NOVARIS" : "View event details"} <span aria-hidden="true">↗</span></a>
+        <a className="outline" href="tel:+916382547078">Call 63825 47078</a>
+      </div>
+      {!registrationOpen && <p className="novaris-facilities">The advertised registration deadline has passed. Contact the organiser for availability.</p>}
+    </div>
+  </section>
+}
+
 function HomePage({setPage}){
   const features = [
     { icon: "🤖", title: "Robotics", desc: "Build and program real robots from the ground up using sensors, actuators, and microcontrollers." },
@@ -83,6 +116,7 @@ function HomePage({setPage}){
  <text x="220" y="70">Ultrasonic sensor</text><text x="490" y="149">Arduino</text>
  </svg></figure>
  </section>
+ <NovarisAdvertisement/>
  <div className="stats wrap">{stats.map(s=><div key={s.l}><strong>{s.v.toLocaleString("en-IN")}<em>{s.s}</em></strong>{s.l}</div>)}</div>
  <section className="block wrap"><div className="label">Our programs</div><h2>What will you build?</h2>
  <div className="tiles">{features.map((f,i)=><a key={f.title} href={i===5?"#contact/School%20Partnership":"#courses"}><small>0{i+1} / GENIX TECH</small><span>↗</span><h3>{f.title}</h3><p>{f.desc}</p></a>)}</div></section>
